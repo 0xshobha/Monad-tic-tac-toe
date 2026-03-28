@@ -25,6 +25,8 @@ from utils import (
     format_timestamp
 )
 from config import (
+import utils.transport
+import utils.session
     APP_CONFIG,
     DISCLAIMER_TEXT,
     FOOTER_TEXT,
